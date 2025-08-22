@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro de Cliente</title>
+    <link rel="stylesheet" href="cadastro-cliente.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <section class="hero hero-form">
+        <div class="form-container">
+            <h2>FlorÉver</h2>
+            <p>Cadastro do cliente</p>
+            <form class="form-card" onsubmit="event.preventDefault(); window.location.href='index.html';">
+                <label>Nome Completo</label>
+                <input type="text" placeholder="Digite seu nome" required>
+                <label>Email</label>
+                <input type="email" placeholder="Digite seu email" required>
+                <label>Senha</label>
+                <input type="password" placeholder="Digite sua senha" required>
+                <label>Endereço</label>
+                <input type="text" placeholder="Digite seu endereço" required>
+                <button type="submit" class="btn primary-btn">Cadastrar</button>
+            </form>
+            <p class="login-link">Já possui uma conta? <a href="./login-cliente.html">Faça login</a></p>
+        </div>
+    </section>
+</body>
+</html>
